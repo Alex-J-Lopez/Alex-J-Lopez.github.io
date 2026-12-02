@@ -12,9 +12,11 @@ export default function About() {
                 My name is Alex Lopez
               </h1>
               <p className="text-lg text-slate-200 mb-6">
-                I'm studying Software Engineering at the Milwaukee School of Engineering. I enjoy building polished front-end
-                experiences, learning new languages and tools, and creating projects that combine hardware and software.
-                When I'm not coding I enjoy exploring the outdoors with a camera in hand and tackling hands-on electronics work.
+                I'm a Software Engineer with a Bachelor of Science in Software Engineering from the Milwaukee School of
+                Engineering, where I graduated with honors in May 2026 and was recognized as a member of the Order of the
+                Engineer. I enjoy building polished front-end experiences, learning new languages and tools, and creating
+                projects that combine hardware and software. When I'm not coding I enjoy exploring the outdoors with a
+                camera in hand and tackling hands-on electronics work.
               </p>
 
               <div className="flex flex-wrap gap-3 mb-6">
@@ -66,9 +68,10 @@ export default function About() {
                 I spent my childhood exploring the outdoors, and I also developed an early interest in electronics and tinkering.
               </p>
               <p>
-                I pursued software engineering at Milwaukee School of Engineering. I enjoy combining software and physical systems,
-                whether that's building web experiences or experimenting with hardware projects. I also enjoy photography and spending time with
-                friends and family when I'm not working on projects.
+                I graduated from Milwaukee School of Engineering in May 2026 with honors, earning a Bachelor of Science in
+                Software Engineering and being named a member of the Order of the Engineer. I enjoy combining software and
+                physical systems, whether that's building web experiences or experimenting with hardware projects. I also
+                enjoy photography and spending time with friends and family when I'm not working on projects.
               </p>
             </div>
           </div>

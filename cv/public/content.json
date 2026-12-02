@@ -1058,6 +1058,27 @@
     ],
     "workHistory": [
         {
+            "title": "Full Stack AI Engineer",
+            "company": "Juno.",
+            "companyUrl": "https://juno.tax",
+            "description": "Full-time platform engineer focused on reliability, security, and developer productivity. Shipped the Karbon integration and unified client email inbox to customers. Improved on-call processes by building optimized dashboards that reduced time-to-diagnosis and accelerated root cause analysis. Created a shared agent skills repository to improve team productivity. Serve in the weekly on-call rotation, resolving production incidents (auth, 2FA) and communicating post-mortems to the team. Maintain the PDF annotator originally built as a contractor. Perform code reviews across frontend, backend, intelligence engine, and infrastructure repositories. Led architecture meetings for greenfield projects.",
+            "technologies": [
+                "Next.js",
+                "NestJS",
+                "React.js",
+                "TypeScript",
+                "AWS",
+                "PostgreSQL Aurora",
+                "Playwright",
+                "CI/CD",
+                "PDF.js",
+                "PDF-lib",
+                "APIs",
+                "Partner Integrations"
+            ],
+            "duration": "June 2026 - Present"
+        },
+        {
             "title": "Developer Consultant (Contract)",
             "company": "Juno.",
             "companyUrl": "https://juno.tax",
@@ -1073,7 +1094,7 @@
                 "PDF-lib",
                 "PDFME"
             ],
-            "duration": "August 2025 - Present"
+            "duration": "August 2025 - June 2026"
         },
         {
             "title": "Software Engineer Intern",
